@@ -1,0 +1,33 @@
+*/__pycache__/
+*.pyc
+*.pkl
+*.pth
+*.zip
+*.DS_Store
+.idea
+modteleop/data
+*.egg-info/
+*outputs
+*.mp4
+*~
+# Vim swap files
+*.swp
+*.swo
+*.swn
+
+# Vim backup files
+*.bak
+*.bkp
+*.backup
+
+# Vim undo files
+*.un~
+*.undo
+*.log
+
+build/
+install/
+log/
+*.npy
+*.csv
+*.png

@@ -1,0 +1,17 @@
+opencv-python
+diffusers
+ml-collections
+natsort
+numpy
+numpy-quaternion
+tensorboard
+torch
+torchvision
+tyro
+mujoco
+mujoco-python-viewer
+simpleaudio
+dm_control
+pynput
+termcolor
+pyrealsense2
