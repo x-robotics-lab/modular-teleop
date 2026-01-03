@@ -98,7 +98,7 @@ If you find Humanoid Teleop or this codebase helpful, please consider cite:
 @article{qi2025coordinated,
   title={Coordinated Humanoid Manipulation with Choice Policies},
   author={Qi, Haozhi and Wang, Yen-Jen and Lin, Toru and Yi, Brent and Ma, Yi and Sreenath, Koushil and Malik, Jitendra},
-  journal={arXiv},
+  journal={arXiv:2512.25072},
   year={2025}
 }
 ```
